@@ -1,0 +1,25 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/Pluto-TV-logo.png", Pluto TV Películas
+https://i.mjh.nz/PlutoTV/mx/5df9759b17e6f80009cefc4f.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/Pluto-TV-logo.png", Pluto TV Series
+https://i.mjh.nz/PlutoTV/mx/5df9758e17e6f80009cefc46.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.plex.tv/wp-content/uploads/2020/10/plex-logo.png", Plex Películas Gratis
+https://plex-plex-1.plex.wurl.com/manifest/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f6/Rakuten_TV_logo.png", Rakuten TV Free Movies
+https://rakuten-rakutenmovis-1-eu.rakuten.wurl.com/manifest/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.samsung.com/etc/designs/smg/global/imgs/logo_samsung.png", Samsung TV Plus Películas
+https://i.mjh.nz/SamsungTVPlus/MXBA0800001A.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/Pluto-TV-logo.png", Pluto TV Cine Acción
+https://i.mjh.nz/PlutoTV/mx/5df975b117e6f80009cefc51.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/Pluto-TV-logo.png", Pluto TV Cine Comedia
+https://i.mjh.nz/PlutoTV/mx/5df975b317e6f80009cefc53.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/Pluto-TV-logo.png", Pluto TV Series Clásicas
+https://i.mjh.nz/PlutoTV/mx/5f2a4db893601b0007a9c7f1.m3u8
